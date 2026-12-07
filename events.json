@@ -120,40 +120,6 @@
     ]
   },
   {
-    "summary": "De Pata Negra a Raimundo Amador - Roig Arena",
-    "title": "De Pata Negra a Raimundo Amador",
-    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "De Pata Negra a Raimundo Amador live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/raimundoamador-20261205/\nTickets: https://tickets.oneboxtds.com/roigarena/select/2965630?hl=es-ES",
-    "start": "2026-12-05T21:00:00+01:00",
-    "end": "2026-12-05T23:30:00+01:00",
-    "category": "Concert",
-    "url": "https://www.roigarena.com/es/event/raimundoamador-20261205/",
-    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/2965630?hl=es-ES",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fab12b8c8-a234-419c-aac2-a3bc41647ba6?alt=media&optimize=high&quality=70&width=500",
-    "source_web": "https://www.roigarena.com/es/eventos/",
-    "sources": [
-      "https://www.roigarena.com/es/eventos/",
-      "https://www.roigarena.com/"
-    ]
-  },
-  {
-    "summary": "Ni\u00f1a Pastori - Roig Arena",
-    "title": "Ni\u00f1a Pastori",
-    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Ni\u00f1a Pastori live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/nina-pastori-20261206/\nTickets: https://tickets.oneboxtds.com/roigarena/select/2982017?hl=es-ES",
-    "start": "2026-12-06T21:00:00+01:00",
-    "end": "2026-12-06T23:30:00+01:00",
-    "category": "Concert",
-    "url": "https://www.roigarena.com/es/event/nina-pastori-20261206/",
-    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/2982017?hl=es-ES",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Ff9763687-f2c1-4704-b6f0-16e5bbd37a4c?alt=media&optimize=high&quality=70&width=500",
-    "source_web": "https://www.roigarena.com/es/eventos/",
-    "sources": [
-      "https://www.roigarena.com/es/eventos/",
-      "https://www.roigarena.com/"
-    ]
-  },
-  {
     "summary": "Nuevas Mutaciones Tour 2026 - Bunbury - Roig Arena",
     "title": "Nuevas Mutaciones Tour 2026 - Bunbury",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
@@ -270,7 +236,8 @@
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F0693a914-182b-4843-b75e-242c69217c6d?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
-      "https://www.roigarena.com/es/eventos/"
+      "https://www.roigarena.com/es/eventos/",
+      "https://www.roigarena.com/"
     ]
   },
   {
@@ -286,7 +253,8 @@
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fdbda09f2-3da6-403a-b31d-796b0f7cd0f1?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
-      "https://www.roigarena.com/es/eventos/"
+      "https://www.roigarena.com/es/eventos/",
+      "https://www.roigarena.com/"
     ]
   },
   {
@@ -322,22 +290,6 @@
     ]
   },
   {
-    "summary": "The Trouble With The Truth Tour -\u00a0Macy Gray - Roig Arena",
-    "title": "The Trouble With The Truth Tour -\u00a0Macy Gray",
-    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "The Trouble With The Truth Tour -\u00a0Macy Gray live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/\nTickets: https://www.notikumi.com/channel/tranquilo-musica/2026/12/15/macy-gray-the-trouble-with-the-truth-tour",
-    "start": "2026-12-15T20:15:00+01:00",
-    "end": "2026-12-15T22:45:00+01:00",
-    "category": "Concert",
-    "url": "https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/",
-    "ticket_url": "https://www.notikumi.com/channel/tranquilo-musica/2026/12/15/macy-gray-the-trouble-with-the-truth-tour",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F055bc7fa-ca0d-43e5-988b-ebf15329b544?alt=media&optimize=high&quality=70&width=500",
-    "source_web": "https://www.roigarena.com/es/eventos/",
-    "sources": [
-      "https://www.roigarena.com/es/eventos/"
-    ]
-  },
-  {
     "summary": "Valencia Basket vs Dubai Baskteball - Roig Arena",
     "title": "Valencia Basket vs Dubai Baskteball",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
@@ -367,6 +319,22 @@
     "source_web": "https://www.valenciabasket.com/ca/calendario",
     "sources": [
       "https://www.valenciabasket.com/ca/calendario"
+    ]
+  },
+  {
+    "summary": "The Trouble With The Truth Tour -\u00a0Macy Gray - Roig Arena",
+    "title": "The Trouble With The Truth Tour -\u00a0Macy Gray",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "The Trouble With The Truth Tour -\u00a0Macy Gray live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/\nTickets: https://www.notikumi.com/channel/tranquilo-musica/2026/12/15/macy-gray-the-trouble-with-the-truth-tour",
+    "start": "2026-12-15T21:00:00+01:00",
+    "end": "2026-12-15T23:30:00+01:00",
+    "category": "Concert",
+    "url": "https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/",
+    "ticket_url": "https://www.notikumi.com/channel/tranquilo-musica/2026/12/15/macy-gray-the-trouble-with-the-truth-tour",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F055bc7fa-ca0d-43e5-988b-ebf15329b544?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
     ]
   },
   {
@@ -488,12 +456,12 @@
     "summary": "Rudolph, El Musical | 18.00h - Roig Arena",
     "title": "Rudolph, El Musical | 18.00h",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Rudolph, El Musical | 18.00h live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/rudolph-musical-20261226/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3044307?hl=es-ES",
+    "description": "Rudolph, El Musical | 18.00h live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/rudolph-musical-20261226/",
     "start": "2026-12-26T18:00:00+01:00",
     "end": "2026-12-26T20:30:00+01:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/rudolph-musical-20261226/",
-    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3044307?hl=es-ES",
+    "ticket_url": "https://www.roigarena.com/es/event/rudolph-musical-20261226/",
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fa735f09f-9d12-416a-b726-3641c0a9dee8?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
@@ -520,12 +488,12 @@
     "summary": "Rudolph El Musical | 18.00h - Roig Arena",
     "title": "Rudolph El Musical | 18.00h",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Rudolph El Musical | 18.00h live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/rudolph-musical-20261227/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3044308?hl=es-ES",
+    "description": "Rudolph El Musical | 18.00h live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/rudolph-musical-20261227/",
     "start": "2026-12-27T18:00:00+01:00",
     "end": "2026-12-27T20:30:00+01:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/rudolph-musical-20261227/",
-    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3044308?hl=es-ES",
+    "ticket_url": "https://www.roigarena.com/es/event/rudolph-musical-20261227/",
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F94568802-2cfb-4539-951b-c9bbb41cabda?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
@@ -536,12 +504,12 @@
     "summary": "Rudolph, El Musical | 18.00h - Roig Arena",
     "title": "Rudolph, El Musical | 18.00h",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Rudolph, El Musical | 18.00h live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/rudolph-musical-20261228/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3044309?hl=es-ES",
+    "description": "Rudolph, El Musical | 18.00h live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/rudolph-musical-20261228/",
     "start": "2026-12-28T18:00:00+01:00",
     "end": "2026-12-28T20:30:00+01:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/rudolph-musical-20261228/",
-    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3044309?hl=es-ES",
+    "ticket_url": "https://www.roigarena.com/es/event/rudolph-musical-20261228/",
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F1914c48f-f11d-438d-81fc-9a35b75cc653?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
@@ -629,15 +597,31 @@
     ]
   },
   {
+    "summary": "Valencia Basket vs Sparr Girona - Roig Arena",
+    "title": "Valencia Basket vs Sparr Girona",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "Valencia Basket vs Sparr Girona live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/valencia-basket-vs-girona-20260103/\nTickets: https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086683?hl=es-ES",
+    "start": "2027-01-03T12:15:00+01:00",
+    "end": "2027-01-03T14:45:00+01:00",
+    "category": "Sports",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-girona-20260103/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086683?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F166c5cba-0c8f-4581-86f8-e6a7d01b0566?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
+    ]
+  },
+  {
     "summary": "Valencia BC vs Spar Girona (Liga Femenina Endesa / J16)",
     "title": "Valencia BC vs Spar Girona",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Official Valencia Basket (Femenino) fixture: Valencia BC vs Spar Girona.\nCompetition: Liga Femenina Endesa / J16\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
+    "description": "Official Valencia Basket (Femenino) fixture: Valencia BC vs Spar Girona.\nCompetition: Liga Femenina Endesa / J16\nVenue: Roig Arena Valencia\nTickets: https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086683?hl=es-ES",
     "start": "2027-01-03T12:15:00+01:00",
     "end": "2027-01-03T14:15:00+01:00",
     "category": "Sports",
     "url": "https://www.valenciabasket.com/",
-    "ticket_url": "https://www.valenciabasket.com/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086683?hl=es-ES",
     "image_url": "",
     "source_web": "https://www.valenciabasket.com/ca/calendario",
     "sources": [
@@ -661,34 +645,36 @@
     ]
   },
   {
-    "summary": "Valencia Basket vs Real Madrid (Liga Endesa / J15)",
+    "summary": "Valencia Basket vs Real Madrid - Roig Arena",
     "title": "Valencia Basket vs Real Madrid",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Official Valencia Basket (Masculino) fixture: Valencia Basket vs Real Madrid.\nCompetition: Liga Endesa / J15\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
+    "description": "Valencia Basket vs Real Madrid live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/valencia-basket-vs-madrid-20260104/\nTickets: https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086634?viewCode=V_blockmap_view\n\nOfficial Fixture Info: Official Valencia Basket (Masculino) fixture: Valencia Basket vs Real Madrid.\nCompetition: Liga Endesa / J15\nVenue: Roig Arena Valencia\nTickets: https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086634?hl=es-ES",
     "start": "2027-01-04T20:00:00+01:00",
-    "end": "2027-01-04T22:00:00+01:00",
+    "end": "2027-01-04T22:30:00+01:00",
     "category": "Sports",
-    "url": "https://www.valenciabasket.com/",
-    "ticket_url": "https://www.valenciabasket.com/",
-    "image_url": "",
-    "source_web": "https://www.valenciabasket.com/ca/calendario",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-madrid-20260104/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086634?viewCode=V_blockmap_view",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F82182f8e-9358-4ece-a123-710040c4e7fe?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
+      "https://www.roigarena.com/es/eventos/",
       "https://www.valenciabasket.com/ca/calendario"
     ]
   },
   {
-    "summary": "Valencia Basket vs Partizan Mozzart Bet Belgrade (EuroLeague / J21)",
+    "summary": "Valencia Basket vs Partizan Mozzart Bet Belgrade - Roig Arena",
     "title": "Valencia Basket vs Partizan Mozzart Bet Belgrade",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Official Valencia Basket (Masculino) fixture: Valencia Basket vs Partizan Mozzart Bet Belgrade.\nCompetition: EuroLeague / J21\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
+    "description": "Valencia Basket vs Partizan Mozzart Bet Belgrade live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/valencia-basket-vs-partizan260107/\nTickets: https://www.valenciabasket.com/entradas-vs-partizan\n\nOfficial Fixture Info: Official Valencia Basket (Masculino) fixture: Valencia Basket vs Partizan Mozzart Bet Belgrade.\nCompetition: EuroLeague / J21\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
     "start": "2027-01-07T20:30:00+01:00",
-    "end": "2027-01-07T22:30:00+01:00",
+    "end": "2027-01-07T22:00:00+01:00",
     "category": "Sports",
-    "url": "https://www.valenciabasket.com/",
-    "ticket_url": "https://www.valenciabasket.com/",
-    "image_url": "",
-    "source_web": "https://www.valenciabasket.com/ca/calendario",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-partizan260107/",
+    "ticket_url": "https://www.valenciabasket.com/entradas-vs-partizan",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F00dde4e5-fdf1-48cd-9b7c-4745559c5be9?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
+      "https://www.roigarena.com/es/eventos/",
       "https://www.valenciabasket.com/ca/calendario"
     ]
   },
@@ -712,12 +698,12 @@
     "summary": "Universo Makina Valencia - Roig Arena",
     "title": "Universo Makina Valencia",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Universo Makina Valencia live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/universo-makina-20270109/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3009310?hl=es-ES",
+    "description": "Universo Makina Valencia live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/universo-makina-20270109/",
     "start": "2027-01-09T16:00:00+01:00",
     "end": "2027-01-09T18:30:00+01:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/universo-makina-20270109/",
-    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3009310?hl=es-ES",
+    "ticket_url": "https://www.roigarena.com/es/event/universo-makina-20270109/",
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Facf953a4-f538-4e91-810f-73807d7d62cf?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
@@ -741,15 +727,31 @@
     ]
   },
   {
+    "summary": "Valencia Basket vs Surne Bilbao Basket - Roig Arena",
+    "title": "Valencia Basket vs Surne Bilbao Basket",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "Valencia Basket vs Surne Bilbao Basket live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/valencia-basket-vs-fenerbahce-20260110/\nTickets: https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086643?hl=es-ES",
+    "start": "2027-01-10T16:30:00+01:00",
+    "end": "2027-01-10T18:00:00+01:00",
+    "category": "Sports",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-fenerbahce-20260110/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086643?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F6d6c5fcc-4bb5-4f15-a5e8-2d6ab2fa9264?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
+    ]
+  },
+  {
     "summary": "Valencia Basket vs Surne Bilbao (Liga Endesa / J17)",
     "title": "Valencia Basket vs Surne Bilbao",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Official Valencia Basket (Masculino) fixture: Valencia Basket vs Surne Bilbao.\nCompetition: Liga Endesa / J17\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
+    "description": "Official Valencia Basket (Masculino) fixture: Valencia Basket vs Surne Bilbao.\nCompetition: Liga Endesa / J17\nVenue: Roig Arena Valencia\nTickets: https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086643?hl=es-ES",
     "start": "2027-01-10T16:30:00+01:00",
     "end": "2027-01-10T18:30:00+01:00",
     "category": "Sports",
     "url": "https://www.valenciabasket.com/",
-    "ticket_url": "https://www.valenciabasket.com/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086643?hl=es-ES",
     "image_url": "",
     "source_web": "https://www.valenciabasket.com/ca/calendario",
     "sources": [
@@ -770,6 +772,22 @@
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
+    ]
+  },
+  {
+    "summary": "Valencia BC vs Tango Bourges Basket (EuroLeague Women / J3)",
+    "title": "Valencia BC vs Tango Bourges Basket",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "Official Valencia Basket (Femenino) fixture: Valencia BC vs Tango Bourges Basket.\nCompetition: EuroLeague Women / J3\nVenue: Roig Arena Valencia\nTickets: https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3097340?hl=es-ES",
+    "start": "2027-01-13T19:30:00+01:00",
+    "end": "2027-01-13T21:30:00+01:00",
+    "category": "Sports",
+    "url": "https://www.valenciabasket.com/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3097340?hl=es-ES",
+    "image_url": "",
+    "source_web": "https://www.valenciabasket.com/ca/calendario",
+    "sources": [
+      "https://www.valenciabasket.com/ca/calendario"
     ]
   },
   {
@@ -837,18 +855,19 @@
     ]
   },
   {
-    "summary": "Valencia BC vs Azulmarino Mallorca Palma (Liga Femenina Endesa / J18)",
-    "title": "Valencia BC vs Azulmarino Mallorca Palma",
+    "summary": "Valencia Basket vs Azulmarino Mallorca Palma - Roig Arena",
+    "title": "Valencia Basket vs Azulmarino Mallorca Palma",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Official Valencia Basket (Femenino) fixture: Valencia BC vs Azulmarino Mallorca Palma.\nCompetition: Liga Femenina Endesa / J18\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
+    "description": "Valencia Basket vs Azulmarino Mallorca Palma live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/valencia-basket-vs-azulmarino_202601/\nTickets: https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086685?hl=es-ES\n\nOfficial Fixture Info: Official Valencia Basket (Femenino) fixture: Valencia BC vs Azulmarino Mallorca Palma.\nCompetition: Liga Femenina Endesa / J18\nVenue: Roig Arena Valencia\nTickets: https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086685?hl=es-ES",
     "start": "2027-01-17T12:15:00+01:00",
-    "end": "2027-01-17T14:15:00+01:00",
+    "end": "2027-01-17T14:45:00+01:00",
     "category": "Sports",
-    "url": "https://www.valenciabasket.com/",
-    "ticket_url": "https://www.valenciabasket.com/",
-    "image_url": "",
-    "source_web": "https://www.valenciabasket.com/ca/calendario",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-azulmarino_202601/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086685?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F9dd2b879-c9ee-4739-8d3d-8eb15ed1018e?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
+      "https://www.roigarena.com/es/eventos/",
       "https://www.valenciabasket.com/ca/calendario"
     ]
   },
@@ -869,18 +888,19 @@
     ]
   },
   {
-    "summary": "Valencia Basket vs MoraBanc Andorra (Liga Endesa / J18)",
+    "summary": "Valencia Basket vs MoraBanc Andorra - Roig Arena",
     "title": "Valencia Basket vs MoraBanc Andorra",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Official Valencia Basket (Masculino) fixture: Valencia Basket vs MoraBanc Andorra.\nCompetition: Liga Endesa / J18\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
+    "description": "Valencia Basket vs MoraBanc Andorra live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/valencia-basket-vs-andorra-20260117/\nTickets: https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086658?hl=es-ES\n\nOfficial Fixture Info: Official Valencia Basket (Masculino) fixture: Valencia Basket vs MoraBanc Andorra.\nCompetition: Liga Endesa / J18\nVenue: Roig Arena Valencia\nTickets: https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086658?hl=es-ES",
     "start": "2027-01-17T18:00:00+01:00",
-    "end": "2027-01-17T20:00:00+01:00",
+    "end": "2027-01-17T20:30:00+01:00",
     "category": "Sports",
-    "url": "https://www.valenciabasket.com/",
-    "ticket_url": "https://www.valenciabasket.com/",
-    "image_url": "",
-    "source_web": "https://www.valenciabasket.com/ca/calendario",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-andorra-20260117/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086658?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F15f109cc-8f38-4d70-9111-a24c8aeed835?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
+      "https://www.roigarena.com/es/eventos/",
       "https://www.valenciabasket.com/ca/calendario"
     ]
   },
@@ -917,18 +937,19 @@
     ]
   },
   {
-    "summary": "Valencia Basket vs LDLC Asvel Villeurbanne (EuroLeague / J24)",
+    "summary": "Valencia Basket vs LDLC Asvel Villeurbanne - Roig Arena",
     "title": "Valencia Basket vs LDLC Asvel Villeurbanne",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Official Valencia Basket (Masculino) fixture: Valencia Basket vs LDLC Asvel Villeurbanne.\nCompetition: EuroLeague / J24\nVenue: Roig Arena Valencia\nTickets: https://www.valenciabasket.com/",
+    "description": "Valencia Basket vs LDLC Asvel Villeurbanne live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/valencia-basket-vs-fenerbahce-20262120/\nTickets: https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086679?hl=es-ES\n\nOfficial Fixture Info: Official Valencia Basket (Masculino) fixture: Valencia Basket vs LDLC Asvel Villeurbanne.\nCompetition: EuroLeague / J24\nVenue: Roig Arena Valencia\nTickets: https://tickets.oneboxtds.com/entradas-vip-valenciabasket/select/3086679?hl=es-ES",
     "start": "2027-01-21T20:00:00+01:00",
-    "end": "2027-01-21T22:00:00+01:00",
+    "end": "2027-01-21T22:30:00+01:00",
     "category": "Sports",
-    "url": "https://www.valenciabasket.com/",
-    "ticket_url": "https://www.valenciabasket.com/",
-    "image_url": "",
-    "source_web": "https://www.valenciabasket.com/ca/calendario",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-fenerbahce-20262120/",
+    "ticket_url": "https://tickets.oneboxtds.com/entradas-valenciabasket/select/3086679?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F28a4ab03-9d91-4f80-a0f4-2ff4213addc9?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
+      "https://www.roigarena.com/es/eventos/",
       "https://www.valenciabasket.com/ca/calendario"
     ]
   },
@@ -958,7 +979,7 @@
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/muse-20270123/",
     "ticket_url": "https://www.livenation.es/show/1701965",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fff50623a-c0da-4eba-a4f1-5b99add74b71?alt=media&optimize=high&quality=70&width=500",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F8faae29f-c114-4d35-81ab-b350b9ed5c38?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
@@ -990,7 +1011,7 @@
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/muse-20270124/",
     "ticket_url": "https://www.livenation.es/show/1701969",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F0ebdda2d-0bdf-4457-9fb5-de3332676e17?alt=media&optimize=high&quality=70&width=500",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fd6d1e9b0-f0d7-46bf-ab07-75c24a3d5ef3?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
@@ -1161,28 +1182,12 @@
     "title": "Raule",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
     "description": "Raule live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/Raule-20270206/",
-    "start": "2027-02-06T21:30:00+01:00",
-    "end": "2027-02-07T23:00:00+01:00",
+    "start": "2027-02-06T21:00:00+01:00",
+    "end": "2027-02-06T23:30:00+01:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/Raule-20270206/",
     "ticket_url": "https://www.roigarena.com/es/event/Raule-20270206/",
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fe36eeb7b-bb4f-4494-b148-13a5bcdf08d8?alt=media&optimize=high&quality=70&width=500",
-    "source_web": "https://www.roigarena.com/es/eventos/",
-    "sources": [
-      "https://www.roigarena.com/es/eventos/"
-    ]
-  },
-  {
-    "summary": "In The Hood - Wade - Roig Arena",
-    "title": "In The Hood - Wade",
-    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "In The Hood - Wade live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/wade-20270207/",
-    "start": "2027-02-07T16:00:00+01:00",
-    "end": "2027-02-07T18:30:00+01:00",
-    "category": "Concert",
-    "url": "https://www.roigarena.com/es/event/wade-20270207/",
-    "ticket_url": "https://www.roigarena.com/es/event/wade-20270207/",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F8ecc13aa-7cb7-4a67-a652-8e62d682d9d7?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
@@ -1202,6 +1207,22 @@
     "source_web": "https://www.valenciabasket.com/ca/calendario",
     "sources": [
       "https://www.valenciabasket.com/ca/calendario"
+    ]
+  },
+  {
+    "summary": "In The Hood - Wade - Roig Arena",
+    "title": "In The Hood - Wade",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "In The Hood - Wade live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/wade-20270207/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3094184?hl=es-ES",
+    "start": "2027-02-07T20:00:00+01:00",
+    "end": "2027-02-07T22:30:00+01:00",
+    "category": "Concert",
+    "url": "https://www.roigarena.com/es/event/wade-20270207/",
+    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3094184?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F5de946fd-86b5-49c8-a220-afd808ad2320?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
     ]
   },
   {
@@ -1447,13 +1468,29 @@
     "summary": "Benito Kamelas - Roig Arena",
     "title": "Benito Kamelas",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "Benito Kamelas live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/benito-kamelas-20270312/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3094716?hl=es-ES",
+    "start": "2027-03-12T21:00:00+01:00",
+    "end": "2027-03-12T23:30:00+01:00",
+    "category": "Concert",
+    "url": "https://www.roigarena.com/es/event/benito-kamelas-20270312/",
+    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3094716?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F58ff69d4-bf34-4f9b-a593-74d1bdf9977e?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
+    ]
+  },
+  {
+    "summary": "Benito Kamelas - Roig Arena",
+    "title": "Benito Kamelas",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
     "description": "Benito Kamelas live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/benito-kamelas-20270313/",
     "start": "2027-03-13T21:00:00+01:00",
     "end": "2027-03-13T23:30:00+01:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/benito-kamelas-20270313/",
     "ticket_url": "https://www.roigarena.com/es/event/benito-kamelas-20270313/",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fc1122f95-7081-4622-9ced-cd77aabe8e6e?alt=media&optimize=high&quality=70&width=500",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fd2d0577e-e97e-4699-b086-4bc852af74ca?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
@@ -1783,12 +1820,12 @@
     "summary": "La Pantera - Roig Arena",
     "title": "La Pantera",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "La Pantera live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/la-pantera-20270414/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3078790?hl=es-ES",
-    "start": "2027-04-14T20:00:00+02:00",
-    "end": "2027-04-14T22:30:00+02:00",
+    "description": "La Pantera live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/la-pantera-20270414/",
+    "start": "2027-04-14T21:00:00+02:00",
+    "end": "2027-04-14T23:30:00+02:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/la-pantera-20270414/",
-    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3078790?hl=es-ES",
+    "ticket_url": "https://www.roigarena.com/es/event/la-pantera-20270414/",
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Ff9e92fa1-661d-4cb8-ad8b-790c726f4f1f?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
@@ -1988,22 +2025,6 @@
     ]
   },
   {
-    "summary": "Harlem Globetrotters - Roig Arena",
-    "title": "Harlem Globetrotters",
-    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "Harlem Globetrotters live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/harlem-globetrotters-20270504/\nTickets: https://entradas.roigarena.com/roigarena/events/59771",
-    "start": "2027-05-04T20:00:00+02:00",
-    "end": "2027-05-04T22:30:00+02:00",
-    "category": "Concert",
-    "url": "https://www.roigarena.com/es/event/harlem-globetrotters-20270504/",
-    "ticket_url": "https://entradas.roigarena.com/roigarena/events/59771",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F0c2caef2-506b-4441-9bec-fa82ad8719a1?alt=media&optimize=high&quality=70&width=500",
-    "source_web": "https://www.roigarena.com/es/eventos/",
-    "sources": [
-      "https://www.roigarena.com/es/eventos/"
-    ]
-  },
-  {
     "summary": "Zona Cero Tour - Rulo y la Contrabanda - Roig Arena",
     "title": "Zona Cero Tour - Rulo y la Contrabanda",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
@@ -2164,6 +2185,22 @@
     ]
   },
   {
+    "summary": "D. Valentino - Roig Arena",
+    "title": "D. Valentino",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "D. Valentino live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
+    "start": "2027-05-23T20:30:00+02:00",
+    "end": "2027-05-23T22:00:00+02:00",
+    "category": "Concert",
+    "url": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
+    "ticket_url": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Faba8746c-ff08-4a78-97d8-97567c4a62a4?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
+    ]
+  },
+  {
     "summary": "Tour \u201cA Flor do Recome\u00e7o\u201d - Salvador Sobral - Roig Arena",
     "title": "Tour \u201cA Flor do Recome\u00e7o\u201d - Salvador Sobral",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
@@ -2180,16 +2217,16 @@
     ]
   },
   {
-    "summary": "D. Valentino - Roig Arena",
-    "title": "D. Valentino",
+    "summary": "Harlem Globetrotters - Roig Arena",
+    "title": "Harlem Globetrotters",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
-    "description": "D. Valentino live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
-    "start": "2027-05-23T21:00:00+02:00",
-    "end": "2027-05-23T23:30:00+02:00",
+    "description": "Harlem Globetrotters live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/harlem-globetrotters-20270504/\nTickets: https://entradas.roigarena.com/roigarena/events/59771",
+    "start": "2027-05-26T19:00:00+02:00",
+    "end": "2027-05-26T21:30:00+02:00",
     "category": "Concert",
-    "url": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
-    "ticket_url": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Faba8746c-ff08-4a78-97d8-97567c4a62a4?alt=media&optimize=high&quality=70&width=500",
+    "url": "https://www.roigarena.com/es/event/harlem-globetrotters-20270504/",
+    "ticket_url": "https://entradas.roigarena.com/roigarena/events/59771",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F0c2caef2-506b-4441-9bec-fa82ad8719a1?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
@@ -2237,7 +2274,7 @@
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/queens-of-the-stone-age-20270621/",
     "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3071626?hl=es-ES",
-    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F3436e0eb-1373-4e98-8013-afaaa130b36f?alt=media&optimize=high&quality=70&width=500",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F679a92fe-9c54-4b4d-a2d6-941ec1b857ee?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
@@ -2280,8 +2317,8 @@
     "title": "Silo\u00e9",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
     "description": "Silo\u00e9 live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/20271009-siloe/\nTickets: https://entradas.siloemusic.es/siloe-terrorismo-emocional-deluxe-tour-valencia-2027",
-    "start": "2027-10-09T20:00:00+02:00",
-    "end": "2027-10-09T22:30:00+02:00",
+    "start": "2027-10-09T21:00:00+02:00",
+    "end": "2027-10-09T23:30:00+02:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/20271009-siloe/",
     "ticket_url": "https://entradas.siloemusic.es/siloe-terrorismo-emocional-deluxe-tour-valencia-2027",
@@ -2340,6 +2377,22 @@
     ]
   },
   {
+    "summary": "Rels B - FLAKK TOUR - Roig Arena",
+    "title": "Rels B - FLAKK TOUR",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "Rels B - FLAKK TOUR live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/rels-b-flakk-tour-20271119/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3094826?hl=es-ES",
+    "start": "2027-11-19T20:00:00+01:00",
+    "end": "2027-11-19T22:30:00+01:00",
+    "category": "Concert",
+    "url": "https://www.roigarena.com/es/event/rels-b-flakk-tour-20271119/",
+    "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3094826?hl=es-ES",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Feaa1fdf8-0c7f-47d2-99ba-55666f1629da?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
+    ]
+  },
+  {
     "summary": "Depedro - Roig Arena",
     "title": "Depedro",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
@@ -2360,8 +2413,8 @@
     "title": "\"Legacy\", a Pink Floyd Tribute Show",
     "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
     "description": "\"Legacy\", a Pink Floyd Tribute Show live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/roger-water-20271127/\nTickets: https://tickets.oneboxtds.com/roigarena/select/3082766?hl=es-ES",
-    "start": "2027-11-27T20:00:00+01:00",
-    "end": "2027-11-27T22:30:00+01:00",
+    "start": "2027-11-27T20:30:00+01:00",
+    "end": "2027-11-27T22:00:00+01:00",
     "category": "Concert",
     "url": "https://www.roigarena.com/es/event/roger-water-20271127/",
     "ticket_url": "https://tickets.oneboxtds.com/roigarena/select/3082766?hl=es-ES",
@@ -2382,6 +2435,22 @@
     "url": "https://www.roigarena.com/es/event/maki-maria-artes-20271127/",
     "ticket_url": "https://tickets.oneboxtds.com/roigarena/events/62563",
     "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2F710727a4-d7c7-4787-af4d-62ceb01df303?alt=media&optimize=high&quality=70&width=500",
+    "source_web": "https://www.roigarena.com/es/eventos/",
+    "sources": [
+      "https://www.roigarena.com/es/eventos/"
+    ]
+  },
+  {
+    "summary": "La Pegatina - Gira Salas del Barrio - Roig Arena",
+    "title": "La Pegatina - Gira Salas del Barrio",
+    "location": "Roig Arena, Av. de Fernando Abril Martorell, 46013 Valencia, Spain",
+    "description": "La Pegatina - Gira Salas del Barrio live at Roig Arena Valencia.\nOfficial details: https://www.roigarena.com/es/event/la-pegatina-gira-salas-del-barrio-20271210/\nTickets: https://tickets.oneboxtds.com/roigarena/events/62611",
+    "start": "2027-12-10T21:30:00+01:00",
+    "end": "2027-12-11T23:00:00+01:00",
+    "category": "Concert",
+    "url": "https://www.roigarena.com/es/event/la-pegatina-gira-salas-del-barrio-20271210/",
+    "ticket_url": "https://tickets.oneboxtds.com/roigarena/events/62611",
+    "image_url": "https://www.roigarena.com/firebase/v0/b/ra-mobileapp-424007.appspot.com/o/public%2Fc617b294-e9c7-418a-b156-41e104da7e94?alt=media&optimize=high&quality=70&width=500",
     "source_web": "https://www.roigarena.com/es/eventos/",
     "sources": [
       "https://www.roigarena.com/es/eventos/"
