@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "last_updated": "2026-12-15T00:40:58.564507",
-  "total_events": 153,
+  "last_updated": "2026-12-21T14:21:52.111119",
+  "total_events": 151,
   "all_three_webs_verified": true,
   "categories": {
-    "Concert": 114,
-    "Party": 2,
-    "Sports": 37
+    "Concert": 119,
+    "Party": 1,
+    "Sports": 31
   },
   "sources": {
     "roigarena_catalog": {
@@ -23,8 +23,8 @@
     },
     "valencia_basket": {
       "url": "https://www.valenciabasket.com/ca/calendario",
-      "scraped_count": 30,
-      "included_count": 30,
+      "scraped_count": 27,
+      "included_count": 27,
       "coverage_pct": 100.0
     }
   },
